@@ -1,1 +1,1 @@
-# searchguard-paid-organic-search
+# SearchGuard Paid and Organic Search Intelligence
