@@ -3,9 +3,6 @@
 # Overview
 This project integrates paid and organic search data to identify potential keyword cannibalization and advertising budget optimization opportunities for a fictional B2B SaaS company (FictionalCompany).
 
-# Tools 
-Python, Pandas, NumPy, Matplotlib, Google Colab
-
 # Methodology
 - Generate synthetic Google Search Console and Google Ads datasets.
 - Integrate and analyze paid and organic search performance.
@@ -23,6 +20,9 @@ Hypothetical monthly savings (25% reduction): $38.92
 
 # Business Recommendation
 Prioritize targeted bid reduction experiments rather than broad budget cuts. Monitor combined paid and organic conversions and revenue before implementing permanent changes.
+
+# Tools 
+Python, Pandas, NumPy, Matplotlib, Google Colab
 
 # How to Run
 Open the notebook in Google Colab, connect Google Drive, and run all cells. No external API credentials are required.
