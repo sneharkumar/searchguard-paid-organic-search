@@ -1,7 +1,7 @@
 # SearchGuard Paid and Organic Search Intelligence
 
 # Overview
-This project integrates paid and organic search data to identify potential keyword cannibalization and advertising budget optimization opportunities for a fictional B2B SaaS company (FictionalCompany).
+This project integrates paid search and organic data to identify potential keyword cannibalization and advertising budget optimization opportunities for a fictional B2B SaaS company (FictionalCompany).
 
 # Methodology
 - Generate synthetic Google Search Console and Google Ads datasets.
